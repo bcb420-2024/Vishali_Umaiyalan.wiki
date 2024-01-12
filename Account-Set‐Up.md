@@ -8,5 +8,5 @@ Duration: 30 minutes
 
 # Setting Up Docker 
 1. Installed Docker for my Mac (https://www.docker.com/products/docker-desktop/)
-3. Ran: docker run -e PASSWORD=changeit  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64
+3. Ran: docker run -e PASSWORD=changeit  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024
 
