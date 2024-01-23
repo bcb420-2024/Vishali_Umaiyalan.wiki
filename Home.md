@@ -1,5 +1,3 @@
-Hello!
-
 # About Me
 My name is Vishali Umaiyalan and I am a fourth-year bioinformatics student. 
 
