@@ -9,3 +9,5 @@ My email is vishali.umaiyalan@mail.utoronto.ca
 1.2 [Plagiarism](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/1.2-Plagiarism) \
 1.3 [R Basics](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/1.3-R-Basics) \
 1.4 [Bioinformatics Basics](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/1.4-Bioinformatics-Basics)
+W1 Literature Review: The five pillars of computational reproducibility: bioinformatics and beyond
+W1 Literature Review: Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers
