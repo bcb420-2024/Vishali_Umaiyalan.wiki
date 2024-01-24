@@ -1,4 +1,4 @@
-**Date**:
-**Estimated Duration**:
-**Actual Duration**:
+**Date**: \
+**Estimated Duration**: \
+**Actual Duration**: \
 **Objective**:
