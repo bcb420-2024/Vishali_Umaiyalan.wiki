@@ -11,7 +11,7 @@ My email is vishali.umaiyalan@mail.utoronto.ca
 1.4 [Bioinformatics Basics](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/1.4-Bioinformatics-Basics) 
 
 # Assigned Papers
-\<Week Number\> \<Paper Name\> \
-W1 [The five pillars of computational reproducibility: bioinformatics and beyond](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/The-five-pillars-of-computational-reproducibility:-bioinformatics-and-beyond) \
-W1 Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers \
-W3 RNA sequencing: the teenage years
+\<Week.Number\> \<Paper Name\> \
+W.1 [The five pillars of computational reproducibility: bioinformatics and beyond](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/The-five-pillars-of-computational-reproducibility:-bioinformatics-and-beyond) \
+W.1 Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers \
+W.3 RNA sequencing: the teenage years
