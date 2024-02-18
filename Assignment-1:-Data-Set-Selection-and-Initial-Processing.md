@@ -4,7 +4,7 @@
 **Actual Duration**: 8 hours \
 **Objective**: Understand file structure for RNA-seq data. Learn how to filter and normalize a chosen data set. 
 
-# Choosing an Expression Data Set (1 hour)
+# Choosing an expression data set (1 hour)
 * Searched [GEO database](https://www.ncbi.nlm.nih.gov/geo/) using the keywords: 'X chromosome'
 * Looked for recent papers with at least 3 controls and 3 patients
 * Chosen data set: [GSE126712](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126712)
@@ -12,7 +12,7 @@
 * Published on February 18, 2020
 * 55 individuals: 14 females with Turner syndrome (X0), 14 males with Klinefelter syndrome (XXY), 13 male controls, and 14 female controls
 
-# Clean the data and map to HUGO symbols
+# Clean the data and map to HUGO symbols (6.5 hours)
 * Counts for each sample were stored in separate files
    * Each file contained a table with the columns: gene_id, transcript_ids, length, effective_length, expected_count, TPM, and FPKM
 * expected_count from each separate file was combined to create one count matrix (rows are genes and columns are samples)
@@ -22,5 +22,5 @@
 * 3 genes were duplicated 
 * Filtered out genes that did not have at least 1 CPM in at least 3 samples
 
-# Apply Normalization
+# Apply Normalization (0.5 hour)
 * Used TMM normalization on filtered counts
