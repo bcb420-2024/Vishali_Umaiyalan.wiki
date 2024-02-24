@@ -17,4 +17,3 @@ W.1 [The five pillars of computational reproducibility: bioinformatics and beyon
 W.1 [Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/W.1-Reproducible,-scalable,-and-shareable-analysis-pipelines-with-bioinformatics-workflow-managers) \
 W.3 [RNA sequencing: the teenage years](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/W.3-RNA-sequencing:-the-teenage-years)
 
-# insights!
