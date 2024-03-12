@@ -11,7 +11,8 @@ My email is vishali.umaiyalan@mail.utoronto.ca
 1.4 [Bioinformatics Basics](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/1.4-Bioinformatics-Basics) \
 2.1 [Assignment 1: Data Set Selection and Initial Processing](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/2.1-Assignment-1:-Data-Set-Selection-and-Initial-Processing) \
 3.1 [Homework Assignment: Annotation Sources](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/3.1-Homework-Assignment:-Annotation-Sources) \
-3.2 [Homework Assignment: G:Profiler](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/3.2-Homework-Assignment:-G:Profiler) 
+3.2 [Homework Assignment: G:Profiler](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/3.2-Homework-Assignment:-G:Profiler) \
+4.1 [Assignment 2: Differential Gene Expression and Preliminary ORA]
 
 # Literature Review
 \<Week.Number\> \<Paper Name\> \
