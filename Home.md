@@ -13,7 +13,8 @@ My email is vishali.umaiyalan@mail.utoronto.ca
 3.1 [Homework Assignment: Annotation Sources](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/3.1-Homework-Assignment:-Annotation-Sources) \
 3.2 [Homework Assignment: G:Profiler](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/3.2-Homework-Assignment:-G:Profiler) \
 4.1 [Assignment 2: Differential Gene Expression and Preliminary ORA](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/4.1-Assignment-2:-Differential-Gene-Expression-and-Preliminary-ORA) \
-5.1 [Homework Assignment: GSEA](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/5.1-Homework-Assignment:-GSEA)
+5.1 [Homework Assignment: GSEA](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/5.1-Homework-Assignment:-GSEA) \
+6.1 [Assignment 3: Data Set Pathway and Network Analysis](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/6.1-Assignment-3:-Data-Set-Pathway-and-Network-Analysis)
 
 # Literature Review
 \<Week.Number\> \<Paper Name\> \
