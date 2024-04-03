@@ -22,7 +22,7 @@ My email is vishali.umaiyalan@mail.utoronto.ca
 3. [Assignment 3: Data Set Pathway and Network Analysis](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/6.1-Assignment-3:-Data-Set-Pathway-and-Network-Analysis)
 
 #### Literature Review
-\<Week.Number\> \<Paper Name\> 
+\<Week.Number\> \<Paper Name\> \
 W.1 [The five pillars of computational reproducibility: bioinformatics and beyond](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/W.1-The-five-pillars-of-computational-reproducibility:-bioinformatics-and-beyond) \
 W.1 [Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/W.1-Reproducible,-scalable,-and-shareable-analysis-pipelines-with-bioinformatics-workflow-managers) \
 W.3 [RNA sequencing: the teenage years](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/W.3-RNA-sequencing:-the-teenage-years)
