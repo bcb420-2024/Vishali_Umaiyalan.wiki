@@ -8,13 +8,13 @@ My email is vishali.umaiyalan@mail.utoronto.ca
 #### Background
 1.1 [Plagiarism](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/1.2-Plagiarism) \
 1.2 [R Basics](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/1.3-R-Basics) \
-1.3 [Bioinformatics Basics](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/1.4-Bioinformatics-Basics) \
+1.3 [Bioinformatics Basics](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/1.4-Bioinformatics-Basics) 
 
 #### Homework Assignments
 2.1 [Account Set-up](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/1.1-Account-Set%E2%80%90Up) \
 2.2 [Homework Assignment: Annotation Sources](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/3.1-Homework-Assignment:-Annotation-Sources) \
 2.3 [Homework Assignment: G:Profiler](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/3.2-Homework-Assignment:-G:Profiler) \
-2.4 [Homework Assignment: GSEA](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/5.1-Homework-Assignment:-GSEA) \
+2.4 [Homework Assignment: GSEA](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/5.1-Homework-Assignment:-GSEA) 
 
 #### Assignments
 3.1 [Assignment 1: Data Set Selection and Initial Processing](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/2.1-Assignment-1:-Data-Set-Selection-and-Initial-Processing) \
