@@ -1,6 +1,6 @@
 **Date**: April 4, 2024 \
-**Estimated Duration**: 1 hour \ 
-**Actual Duration**: 1 hour \
+**Estimated Duration**: 1 hour \
+**Actual Duration**: 2 hour \
 **Objective**: Understand how RNA-sequencing technology has developed over the years, and how it has changed the ability to analyze the transcriptome
 
 # Background
