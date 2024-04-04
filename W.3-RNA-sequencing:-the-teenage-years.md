@@ -38,3 +38,40 @@
     * Long-read platforms: 
          * Cons: lower throughput, higher error rates, depend on having high-quality RNA libraries as input
          * Pros: capture more individual transcripts
+
+# Improved RNA-seq library preparation
+* New methods move beyond poly(A) enrichment and accommodate a wider range of RNA types (e.g. non-coding RNAs)
+* Tag RNA-seq: 
+    * Focus on the 3' ends of transcripts
+    * Reduces costs
+    * Improves analysis efficiency
+* Unique molecular identifiers (UMIs): distinguish between biological and technical duplicates
+
+# Designing better RNA-seq experiments 
+* Adequate replication
+* Choosing optimal read depth (generally, 10-30 million reads per sample are required)
+* Decide between single-end and paired-end sequencing based on research goals
+    * Single-end: one end of each cDNA fragment is used to generate sequence read
+    * Paired-end: two reads for each fragment
+
+# RNA-seq Data Analysis
+* Alignment and assembly
+    * FASTQ files
+    * Convert each sequence read to one or more genomic coordinates
+    * TopHat, STAR, or HISAT
+    * Rely on a reference genome
+    * Computationally efficient: Sailfish, Kallisto, and Salmon
+* Quantification of transcript abundance
+    * Counting sequence reads that overlap known genes using transcriptome annotations
+    * Tools include RSEM, CuffLinks, MMSeq, and HTSeq
+    * Results are combined into an expression matrix
+* Filtering and normalization
+    * Account for differences in read depths, expression patterns, and technical biases
+    * Choice of normalization method has a major impact on results
+    * Must choose a normalization method that is most compatible with the hypothesis
+    * Tools include edgeR, DESeq2, and limma+voom
+
+# Beyond bulk RNA analysis
+* Single-cell RNA-seq and spatial RNA-seq methods: more detailed and localized expression profiles
+* Bulk RNA-seq will remain a dominant tool
+* scRNA-seq: can be used to study alternative-splicing and allele-specific expression
