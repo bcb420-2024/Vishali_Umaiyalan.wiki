@@ -28,4 +28,4 @@ W.1 [Reproducible, scalable, and shareable analysis pipelines with bioinformatic
 W.3 [RNA sequencing: the teenage years](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/W.3-RNA-sequencing:-the-teenage-years) \
 W.4 [Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/W.4-Selecting-between%E2%80%90sample-RNA%E2%80%90seq-normalization-methods-from-the-perspective-of-their-assumptions) \
 W.4 [A scaling normalization method for differential expression analysis of RNA-seq data](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/W.4-A-scaling-normalization-method-for-differential-expression-analysis-of-RNA%E2%80%90seq-data) \
-W.5 [Count-based differential expression analysis of RNA sequencing data using R and Bioconductor]()
+W.5 [Count-based differential expression analysis of RNA sequencing data using R and Bioconductor](https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki/W.5-Count%E2%80%90based-differential-expression-analysis-of-RNA-sequencing-data-using-R-and-Bioconductor)
